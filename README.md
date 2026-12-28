@@ -7,7 +7,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-darshitabansal.netlify.app-c9a84c?style=for-the-badge&labelColor=1a1a14&logo=safari&logoColor=white)](https://darshitabansal.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-darshita--bansal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darshita-bansal-842007324)
 [![CodeChef](https://img.shields.io/badge/CodeChef-3★_·_1609_Rating-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/darshita_b21)
-[![LeetCode](https://img.shields.io/badge/LeetCode-200+_Solved_·_1507-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/darshita_bansal21)
+[![LeetCode](https://img.shields.io/badge/LeetCode-200+_Solved_·_1507-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/darshita_bansal21/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:darshitabansal211005@gmail.com)
 
 </div>
@@ -28,24 +28,21 @@ B.Tech **AI & Data Science** student at **IIIT Raichur** (CGPA **8.34**), curren
 
 ### 🚀 Featured Projects
 
-#### [CrowdBuddy — Real-Time Crowd Management Platform](https://github.com/darshita2110/Crowd_Management_System)
-> `Flutter` `Firebase/Firestore` `Python` `WebSockets` `REST APIs` `Provider/Bloc`
+**[ChunkSwarm: Peer-to-Peer File Sharing](https://github.com/darshita2110/chunkswarm)**
+Hybrid P2P file sharing on raw TCP sockets, with parallel downloads from several peers (**3.6x faster with 4 peers** than with 1, each limited to 5 MB/s), per-chunk SHA-256 checks, resume, and **121 automated tests** in CI.
+`Python` `TCP Sockets` `Multithreading` `Flask` `SQLite` `GitHub Actions`
 
-- Real-time crowd-analytics pipeline linking a Flutter (Provider/Bloc) client with Python microservices over WebSockets and an event-driven Firestore backend for low-latency alerts
-- Non-blocking, thread-safe alert dispatch using **O(log n) priority queues** to prioritise emergency events under concurrency
+**[MediSync: Medication Coordination for Families](https://github.com/darshita2110/MediSync)** (in development)
+Tracks which doctor prescribed what, flags duplicate medicines across doctors, and keeps caregivers on one dose timeline. Express 5 and PostgreSQL API with JWT auth, four caregiver roles and a reminder worker.
+`Flutter` `Node.js/Express` `PostgreSQL` `JWT` `GitHub Actions`
 
-#### [CultureConnect — AI-Powered Heritage Travel Ecosystem](https://github.com/darshita2110/CultureConnect)
-> `React/Next.js` `FastAPI` `Gemini LLM API` `MongoDB` `SQL` `Google Maps API`
+**[CrowdBuddy: Crowd Management Platform](https://github.com/darshita2110/Crowd_Management_System)** (six-person team)
+Event-safety platform. I worked on the Flutter attendee app and integrated it with the team's FastAPI and MongoDB backend.
+`Flutter` `Dart` `REST APIs` `FastAPI` `MongoDB` `Firebase Auth`
 
-- FastAPI backend orchestrating multi-step Gemini LLM workflows for personalised itineraries
-- MongoDB **2dsphere indexing** for O(log n) nearby-attraction lookups via the Google Maps API
-- Client-side caching & offline-first sync in React/Next.js cutting redundant API calls by **~60%**
-
-#### [ChunkSwarm — Peer-to-Peer Chunk-Based File Sharing](https://github.com/darshita2110/chunkswarm)
-> `Python` `TCP/UDP Sockets` `Multithreading` `P2P Networking`
-
-- Splits files into chunks and downloads them in parallel from multiple peers over TCP, with multithreaded peer handling
-- Per-chunk **SHA-256 integrity checks** with automatic re-requests for corrupted or missing chunks, ensuring reliable reassembly
+**[Culture Connect: AI-Powered Heritage Travel Guide](https://github.com/darshita2110/CultureConnect)**
+Flutter app that generates city guides (food, dress, history, culture, places) with the Gemini API, with Groq and built-in data as fallbacks.
+`Flutter` `Dart` `Gemini API` `Groq API` `Firebase Auth`
 
 ---
 
@@ -109,14 +106,27 @@ B.Tech **AI & Data Science** student at **IIIT Raichur** (CGPA **8.34**), curren
 
 ---
 
+### 📜 Certifications
+
+MeitY and nasscom FutureSkills Prime, issued 27 December 2026. [View the certificates](https://darshitabansal.netlify.app/#certifications)
+
+| Certificate | Result | ID |
+|---|---|---|
+| Gen AI Certification Program | Gold, 100% | FSP/2026/12/10661778 |
+| Full Stack Web Development Hybrid Training Program | Gold, 95% | FSP/2026/12/10661187 |
+| Python Programming for Artificial Intelligence | Gold, 89% | FSP/2026/12/10661457 |
+| Course on Python | Gold, 81% | FSP/2026/12/10661605 |
+
+---
+
 ### 🏆 Achievements
 
 | | |
 |---|---|
 | 🏅 **CodeChef 3★** | Max rating **1609** · **300+ problems** solved · Silver Problem-Solver badge — [`darshita_b21`](https://www.codechef.com/users/darshita_b21) |
-| 💻 **LeetCode** | **200+ problems** · 13 contests (rating **1507**) · 100 Days Badge 2026 — [`darshita_bansal21`](https://leetcode.com/darshita_bansal21) |
+| 💻 **LeetCode** | **200+ problems** · 13 contests (rating **1507**) · 100 Days Badge 2026 — [`darshita_bansal21`](https://leetcode.com/u/darshita_bansal21/) |
 | 🐞 **Fastest Debugger** | Won the debugging round at Code Conflux Showdown 2026 (college tech fest) |
-| 🥈 **Silver Medal** | Inter-IIIT Sports Meet 2024-25 — Girls Table Tennis Captain |
+| 🥈 **Silver Medal** | Inter-IIIT Sports Meet 2024 & 2026— Girls Table Tennis Captain |
 | 🎖️ **NSO Secretary** | Organised Mass Run for **300+ students**; secured institutional sports funding |
 
 ---
